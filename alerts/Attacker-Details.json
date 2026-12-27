@@ -1,1 +1,95 @@
-
+{
+  "_index": "wazuh-alerts-4.x-2026.10.10",
+  "_id": "v-B0JaEBDqIobqbA1SWN",
+  "_score": 1,
+  "_source": {
+    "predecoder": {
+      "hostname": "cyberboy-VirtualBox",
+      "program_name": "sshd",
+      "timestamp": "Oct 10 10:56:13"
+    },
+    "agent": {
+      "ip": "192.168.0.111",
+      "name": "Ubuntu-24.04",
+      "id": "002"
+    },
+    "manager": {
+      "name": "DESKTOP-BAHFM2F"
+    },
+    "data": {
+      "srcip": "192.168.0.113",
+      "dstuser": "cyberboy",
+      "srcport": "52614"
+    },
+    "rule": {
+      "mail": false,
+      "level": 5,
+      "hipaa": [
+        "164.312.b"
+      ],
+      "pci_dss": [
+        "10.2.4",
+        "10.2.5"
+      ],
+      "tsc": [
+        "CC6.1",
+        "CC6.8",
+        "CC7.2",
+        "CC7.3"
+      ],
+      "description": "sshd: authentication failed.",
+      "groups": [
+        "syslog",
+        "sshd",
+        "authentication_failed"
+      ],
+      "nist_800_53": [
+        "AU.14",
+        "AC.7"
+      ],
+      "gdpr": [
+        "IV_35.7.d",
+        "IV_32.2"
+      ],
+      "firedtimes": 2,
+      "mitre": {
+        "technique": [
+          "Password Guessing",
+          "SSH"
+        ],
+        "id": [
+          "T1110.001",
+          "T1021.004"
+        ],
+        "tactic": [
+          "Credential Access",
+          "Lateral Movement"
+        ]
+      },
+      "id": "5760",
+      "gpg13": [
+        "7.1"
+      ]
+    },
+    "decoder": {
+      "parent": "sshd",
+      "name": "sshd"
+    },
+    "full_log": "Oct 10 10:56:13 cyberboy-VirtualBox sshd[6024]: Failed password for cyberboy from 192.168.0.113 port 52614 ssh2",
+    "input": {
+      "type": "log"
+    },
+    "@timestamp": "2026-10-10T10:56:12.538Z",
+    "location": "journald",
+    "id": "1791629772.35986",
+    "timestamp": "2026-10-10T15:56:12.538+0500"
+  },
+  "fields": {
+    "timestamp": [
+      "2026-10-10T10:56:12.538Z"
+    ],
+    "@timestamp": [
+      "2026-10-10T10:56:12.538Z"
+    ]
+  }
+}

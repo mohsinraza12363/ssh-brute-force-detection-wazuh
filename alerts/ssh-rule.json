@@ -1,0 +1,60 @@
+{
+  "_index": "wazuh-alerts-4.x-2026.10.10",
+  "_id": "u-B0JaEBDqIobqbA1SWN",
+  "_score": 1,
+  "_source": {
+    "agent": {
+      "ip": "192.168.0.111",
+      "name": "Ubuntu-24.04",
+      "id": "002"
+    },
+    "data": {
+      "uid": "0",
+      "srcip": "192.168.0.113",
+      "euid": "0",
+      "dstuser": "cyberboy",
+      "tty": "ssh"
+    },
+    "rule": {
+      "firedtimes": 1,
+      "mail": true,
+      "level": 12,
+      "description": "Correlation Brute Force SSH Attack Detected",
+      "groups": [
+        "Brute-Force-Correlation",
+        "authentication_failed",
+        "brute_force"
+      ],
+      "id": "127000",
+      "frequency": 3
+    },
+    "full_log": "Oct 10 10:56:11 cyberboy-VirtualBox sshd[6027]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.0.113  user=cyberboy",
+    "id": "1791629770.30748",
+    "timestamp": "2026-10-10T15:56:10.751+0500",
+    "predecoder": {
+      "hostname": "cyberboy-VirtualBox",
+      "program_name": "sshd",
+      "timestamp": "Oct 10 10:56:11"
+    },
+    "previous_output": "Oct 10 10:56:11 cyberboy-VirtualBox sshd[6024]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.0.113  user=cyberboy\nOct 10 10:56:11 cyberboy-VirtualBox sshd[6025]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.0.113  user=cyberboy",
+    "manager": {
+      "name": "DESKTOP-BAHFM2F"
+    },
+    "decoder": {
+      "name": "pam"
+    },
+    "input": {
+      "type": "log"
+    },
+    "@timestamp": "2026-10-10T10:56:10.751Z",
+    "location": "journald"
+  },
+  "fields": {
+    "timestamp": [
+      "2026-10-10T10:56:10.751Z"
+    ],
+    "@timestamp": [
+      "2026-10-10T10:56:10.751Z"
+    ]
+  }
+}
